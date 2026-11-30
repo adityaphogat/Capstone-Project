@@ -141,24 +141,10 @@ The assistant was evaluated on the 5 mandatory scenarios:
 3. **Privacy protection:** All IP addresses, email IDs, and account numbers are masked before showing them on screen or saving them to CSV.
 4. **Limitations:** The data used is synthetic for lab teaching. In an actual enterprise SOC, systems must be connected to live SIEM logs, threat intelligence feeds (MITRE ATT&CK), and continuous retraining.
 
----
-
-## 9. Viva Questions & Student Answers
-
-1. **Q: Why should we compare Decision Tree and Neural Network predictions?**  
-   *A:* When both models agree, we have higher confidence in the output. When they disagree, it shows uncertainty and tells us that a human analyst should review the event.
-2. **Q: What does feature importance tell us?**  
-   *A:* It indicates which input feature contributed the most to the Decision Tree's decisions. In our notebook, `download_mb` had the highest importance.
-3. **Q: Why is data masking necessary in cybersecurity logs?**  
-   *A:* To protect user privacy and make sure personal details (like real IPs, emails, and account numbers) aren't leaked in screenshots, reports, or shared Colab notebooks.
-4. **Q: What four fields should a responsible security alert contain?**  
-   *A:* Masked entity identifier, evidence/reasons for the alert, risk severity level, and a recommended human action.
-5. **Q: When should an alert be sent for human review?**  
-   *A:* When risk is High, when the two models disagree, or when prediction confidence drops below 70%.
 
 ---
 
-## 10. Conclusion & Deliverables Compliance Checklist
+## 09. Conclusion & Deliverables Compliance Checklist
 
 In this capstone lab practical, I successfully built and tested an integrated Mini AI Cybersecurity Assistant in Google Colab. The project demonstrated how combining rule-based threat detection, supervised machine learning, neural networks, privacy masking, and human review creates a reliable and responsible security workflow.
 
